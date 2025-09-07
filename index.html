@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>MotoShop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/media.css">
+</head>
+
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="header__inner">
+        <div class="header__logo"><img src="images/motoshop-logo.png" alt=""></div>
+        <nav class="header__menu">
+          <ul>
+            <li><a href="#">Ayuda</a></li>
+            <li><a href="#">Nuestras tiendas</a></li>
+            <li><a href="#">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <section class="banner">
+    <div class="container">
+      <div class="slider-frame">
+        <div class="slider">
+          <div class="slider-box">
+            <div class="slide"><img src="images/banner-1.jpg" alt="Слайд 1"></div>
+            <div class="slide"><img src="images/banner-2.jpg" alt="Слайд 2"></div>
+            <div class="slide"><img src="images/banner-3.jpg" alt="Слайд 3"></div>
+          </div>
+          <div class="dots">
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="product-one" id="product">
+    <div class="container">
+      <div class="product__inner">
+        <div class="product__content">
+          <div class="product__tabs">
+
+            <div class="tabs">
+              <span class="tab active" data-id="1">Inicio</span>
+              <span class="tab" data-id="2">Carretera</span>
+              <span class="tab" data-id="3">Ciudad</span>
+              <span class="tab" data-id="4">Accesorios</span>
+            </div>
+
+            <div class="tab__content">
+
+              <!-- #1(Inicio) -->
+              <div class="tab-item active-tab" id="1">
+                <div class="tab__box">
+
+                  <div class="tab__box-top">
+                    <div class="tab__box-top">
+                      <div class="tab__box-destacados">
+                        <h2 class="tab__box-title">Articulos destacados</h2>
+                        <div class="destacados__box">
+
+                          <div class="destacados__box-item">
+                            <img src="images/cascos/casco-1.jpg" alt="">
+                            <a href="#">AGV Skylinw Block</a>
+                          </div>
+                          <div class="destacados__box-item">
+                            <img src="images/cascos/casco-3.jpg" alt="">
+                            <a href="#">AGV Skylinw Block</a>
+                          </div>
+                          <div class="destacados__box-item">
+                            <img src="images/cascos/trail-2.jpg" alt="">
+                            <a href="#">AGV Skylinw Block</a>
+                          </div>
+                          <div class="destacados__box-item">
+                            <img src="images/cascos/modular-4.jpg" alt="">
+                            <a href="#">AGV Skylinw Block</a>
+                          </div>
+
+
+                        </div>
+                      </div>
+                      <div class="tab__box-marcas">
+                        <h2 class="tab__box-title">Narcas mas vendidas</h2>
+                        <div class="marcas__box">
+                          <div class="destacados__box-item">
+                            <img src="images/web_bg.jpg" alt="">
+                            <a href="#">Ver todas las marcas</a>
+                          </div>
+
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="tab__box-product">
+                    <div class="tab__products">
+
+                      <div class="tab__products-categorias">
+                        <h2 class="tab__box-title">Categorías</h2>
+                        <div class="tab__products-categorias-box">
+                          <span class="tab__product active" data-id="cat-1">Botas</span>
+                          <span class="tab__product" data-id="cat-2">Cascos</span>
+                          <span class="tab__product" data-id="cat-3">Chaquetas</span>
+                          <span class="tab__product" data-id="cat-4">Aceites y líquidos</span>
+                        </div>
+                      </div>
+
+                      <div class="tab__products-content">
+                        <h2 class="tab__box-title">Articulos mas vendidos</h2>
+                        <div class="tab__products-content-box">
+
+                          <!-- #1 -->
+                          <div class="tab__product-content active-tab" id="cat-1">
+
+                            <select class="sort-select">
+                              <option value="default" disabled selected>Ordenar por:</option>
+                              <option value="price-asc">Precio: de menor a mayor</option>
+                              <option value="price-desc">Precio: de mayor a menor</option>
+                            </select>
+
+                            <div class="product-content__items">
+
+                              <div class="product-content__item" data-price="134.99">
+                                <div class="product-content__item-title">Botas de moto</div>
+                                <img src="images/botas/botas-1.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">134,95€</div>
+                                </div>
+                              </div>
+
+                              <div class="product-content__item" data-price="102.80">
+                                <div class="product-content__item-title">Zapatillas moto SEKTOR</div>
+                                <img src="images/botas/botas-2.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">102,80€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item" data-price="156.95">
+                                <div class="product-content__item-title">Botas de moto Vandal</div>
+                                <img src="images/botas/botas-3.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">156,95€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item" data-price="254.95">
+                                <div class="product-content__item-title">Botas de moto Vandal II</div>
+                                <img src="images/botas/botas-4.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">254,95€</div>
+                                </div>
+                              </div>
+                            </div>
+
+                          </div>
+
+                          <!-- #2 -->
+                          <div class="tab__product-content" id="cat-2">
+                            <select class="sort-select">
+                              <option value="default" disabled selected>Ordenar por:</option>
+                              <option value="price-asc">Precio: de menor a mayor</option>
+                              <option value="price-desc">Precio: de mayor a menor</option>
+                            </select>
+
+                            <div class="product-content__items">
+                              <div class="product-content__item" data-price="251.63">
+                                <div class="product-content__item-title">Scorpion ADX-1</div>
+                                <img src="images/cascos/casco-1.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">251,63€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item" data-price="332.54">
+                                <div class="product-content__item-title">Scorpion ADX-2</div>
+                                <img src="images/cascos/casco-2.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">332,54€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item" data-price="224.66">
+                                <div class="product-content__item-title">Scorpion Exo-930</div>
+                                <img src="images/cascos/casco-3.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">224,66€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item" data-price="142.95">
+                                <div class="product-content__item-title">Scorpion Exo-Tech</div>
+                                <img src="images/cascos/casco-4.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">142,95€</div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+
+                          <!-- #3 -->
+                          <div class="tab__product-content" id="cat-3">
+                            <select class="sort-select">
+                              <option value="default" disabled selected>Ordenar por:</option>
+                              <option value="price-asc">Precio: de menor a mayor</option>
+                              <option value="price-desc">Precio: de mayor a menor</option>
+                            </select>
+
+                            <div class="product-content__items">
+                              <div class="product-content__item" data-price="119.25">
+                                <div class="product-content__item-title">Chaqueta Moto Racing</div>
+                                <img src="images/chaquetas/racing-1.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">119,25€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item" data-price="102.80">
+                                <div class="product-content__item-title">Mujer Racing</div>
+                                <img src="images/chaquetas/racing-2.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">102,80€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item" data-price="135.95">
+                                <div class="product-content__item-title">Racing Hombre</div>
+                                <img src="images/chaquetas/racing-3.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">135,95€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item" data-price="254.95">
+                                <div class="product-content__item-title">Racing Hombre</div>
+                                <img src="images/chaquetas/racing-4.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">254,95€</div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- #4 -->
+                          <div class="tab__product-content" id="cat-4">
+                            <select class="sort-select">
+                              <option value="default" disabled selected>Ordenar por:</option>
+                              <option value="price-asc">Precio: de menor a mayor</option>
+                              <option value="price-desc">Precio: de mayor a menor</option>
+                            </select>
+
+                            <div class="product-content__items">
+
+                              <div class="product-content__item" data-price="37.35">
+                                <div class="product-content__item-title">Castrol Power1</div>
+                                <img src="images/aceite/motor-1.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">37,35€</div>
+                                </div>
+                              </div>
+
+                              <div class="product-content__item" data-price="43.50">
+                                <div class="product-content__item-title">Motul 7100</div>
+                                <img src="images/aceite/motor-2.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">43,50€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item" data-price="10.45">
+                                <div class="product-content__item-title">aceite repsol 1l</div>
+                                <img src="images/aceite/motor-3.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">10,45€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item" data-price="18.90">
+                                <div class="product-content__item-title">Motorex 2T</div>
+                                <img src="images/aceite/motor-4.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">18,90€</div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+
+
+
+                        </div>
+                      </div>
+
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+
+
+
+
+              <!-- #2(Carretera) -->
+              <div class="tab-item" id="2">
+                <div class="tab__box">
+
+                  <div class="tab__box-top">
+                    <div class="tab__box-top">
+                      <div class="tab__box-destacados">
+                        <h2 class="tab__box-title">Articulos destacados</h2>
+                        <div class="destacados__box">
+
+                          <div class="destacados__box-item">
+                            <img src="images/cascos/modular-4.jpg" alt="">
+                            <a href="#">AGV Skylinw Block</a>
+                          </div>
+                          <div class="destacados__box-item">
+                            <img src="images/cascos/casco-1.jpg" alt="">
+                            <a href="#">AGV Skylinw Block</a>
+                          </div>
+                          <div class="destacados__box-item">
+                            <img src="images/cascos/casco-3.jpg" alt="">
+                            <a href="#">AGV Skylinw Block</a>
+                          </div>
+                          <div class="destacados__box-item">
+                            <img src="images/cascos/trail-2.jpg" alt="">
+                            <a href="#">AGV Skylinw Block</a>
+                          </div>
+
+
+
+                        </div>
+                      </div>
+                      <div class="tab__box-marcas">
+                        <h2 class="tab__box-title">Narcas mas vendidas</h2>
+                        <div class="marcas__box">
+                          <div class="destacados__box-item">
+                            <img src="images/web_bg.jpg" alt="">
+                            <a href="#">Ver todas las marcas</a>
+                          </div>
+
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="tab__box-product">
+                    <div class="tab__products">
+
+                      <div class="tab__products-categorias">
+                        <h2 class="tab__box-title">Categorías</h2>
+                        <div class="tab__products-categorias-box">
+                          <span class="tab__product active" data-id="cat-1">Botas</span>
+                          <span class="tab__product" data-id="cat-2">Cascos</span>
+                          <span class="tab__product" data-id="cat-3">Chaquetas</span>
+                        </div>
+                      </div>
+
+                      <div class="tab__products-content">
+                        <h2 class="tab__box-title">Articulos mas vendidos</h2>
+                        <div class="tab__products-content-box">
+
+                          <!-- #1 -->
+                          <div class="tab__product-content active-tab" id="cat-1">
+
+                            <select class="sort-select">
+                              <option value="default" disabled selected>Ordenar por:</option>
+                              <option value="price-asc">Precio: de menor a mayor</option>
+                              <option value="price-desc">Precio: de mayor a menor</option>
+                            </select>
+
+                            <div class="product-content__items">
+
+                              <div class="product-content__item" data-price="169.96">
+                                <div class="product-content__item-title">Stelvio alta</div>
+                                <img src="images/botas/touring-1.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">169,96€</div>
+                                </div>
+                              </div>
+
+                              <div class="product-content__item" data-price="102.80">
+                                <div class="product-content__item-title">Stelvio alta</div>
+                                <img src="images/botas/touring-2.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">102,80€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item" data-price="178.46">
+                                <div class="product-content__item-title">Botas Oberalp BT7</div>
+                                <img src="images/botas/touring-3.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">178,46€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item" data-price="125.96">
+                                <div class="product-content__item-title">Spark II Rebelhorn</div>
+                                <img src="images/botas/touring-4.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">125,96€</div>
+                                </div>
+                              </div>
+                            </div>
+
+                          </div>
+
+                          <!-- #2 -->
+                          <div class="tab__product-content" id="cat-2">
+                            <select class="sort-select">
+                              <option value="default" disabled selected>Ordenar por:</option>
+                              <option value="price-asc">Precio: de menor a mayor</option>
+                              <option value="price-desc">Precio: de mayor a menor</option>
+                            </select>
+
+                            <div class="product-content__items">
+                              <div class="product-content__item" data-price="251.63">
+                                <div class="product-content__item-title">Scorpion ADX-1</div>
+                                <img src="images/cascos/casco-1.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">251,63€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item" data-price="332.54">
+                                <div class="product-content__item-title">Scorpion ADX-2</div>
+                                <img src="images/cascos/casco-2.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">332,54€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item" data-price="224.66">
+                                <div class="product-content__item-title">Scorpion Exo-930</div>
+                                <img src="images/cascos/casco-3.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">224,66€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item" data-price="142.95">
+                                <div class="product-content__item-title">Scorpion Exo-Tech</div>
+                                <img src="images/cascos/casco-4.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">142,95€</div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+
+                          <!-- #3 -->
+                          <div class="tab__product-content" id="cat-3">
+                            <select class="sort-select">
+                              <option value="default" disabled selected>Ordenar por:</option>
+                              <option value="price-asc">Precio: de menor a mayor</option>
+                              <option value="price-desc">Precio: de mayor a menor</option>
+                            </select>
+
+                            <div class="product-content__items">
+                              <div class="product-content__item" data-price="119.25">
+                                <div class="product-content__item-title">Chaqueta Moto Racing</div>
+                                <img src="images/chaquetas/racing-1.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">119,25€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item" data-price="102.80">
+                                <div class="product-content__item-title">Mujer Racing</div>
+                                <img src="images/chaquetas/racing-2.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">102,80€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item" data-price="135.95">
+                                <div class="product-content__item-title">Racing Hombre</div>
+                                <img src="images/chaquetas/racing-3.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">135,95€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item" data-price="254.95">
+                                <div class="product-content__item-title">Racing Hombre</div>
+                                <img src="images/chaquetas/racing-4.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">254,95€</div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+
+                          <!-- #4 -->
+                          <div class="tab__product-content" id="cat-4">
+                            <select class="sort-select">
+                              <option value="default" disabled selected>Ordenar por:</option>
+                              <option value="price-asc">Precio: de menor a mayor</option>
+                              <option value="price-desc">Precio: de mayor a menor</option>
+                            </select>
+
+                            <div class="product-content__items">
+                              <div class="product-content__item">
+                                <div class="product-content__item-title">Botas de moto</div>
+                                <img src="images/botas/botas-1.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">134,95€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item">
+                                <div class="product-content__item-title">Botas de moto</div>
+                                <img src="images/botas/botas-1.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">134,95€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item">
+                                <div class="product-content__item-title">Botas de moto</div>
+                                <img src="images/botas/botas-1.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">134,95€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item">
+                                <div class="product-content__item-title">Botas de moto</div>
+                                <img src="images/botas/botas-1.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">134,95€</div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+
+                        </div>
+                      </div>
+
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+
+
+
+              <!-- #3(Ciudad) -->
+              <div class="tab-item" id="3">
+                <div class="tab__box">
+
+                  <div class="tab__box-top">
+                    <div class="tab__box-top">
+                      <div class="tab__box-destacados">
+                        <h2 class="tab__box-title">Articulos destacados</h2>
+                        <div class="destacados__box">
+
+                          <div class="destacados__box-item">
+                            <img src="images/cascos/casco-3.jpg" alt="">
+                            <a href="#">AGV Skylinw Block</a>
+                          </div>
+                          <div class="destacados__box-item">
+                            <img src="images/cascos/casco-1.jpg" alt="">
+                            <a href="#">AGV Skylinw Block</a>
+                          </div>
+                          <div class="destacados__box-item">
+                            <img src="images/cascos/trail-2.jpg" alt="">
+                            <a href="#">AGV Skylinw Block</a>
+                          </div>
+                          <div class="destacados__box-item">
+                            <img src="images/cascos/modular-4.jpg" alt="">
+                            <a href="#">AGV Skylinw Block</a>
+                          </div>
+
+
+                        </div>
+                      </div>
+                      <div class="tab__box-marcas">
+                        <h2 class="tab__box-title">Narcas mas vendidas</h2>
+                        <div class="marcas__box">
+                          <div class="destacados__box-item">
+                            <img src="images/web_bg.jpg" alt="">
+                            <a href="#">Ver todas las marcas</a>
+                          </div>
+
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="tab__box-product">
+                    <div class="tab__products">
+
+                      <div class="tab__products-categorias">
+                        <h2 class="tab__box-title">Categorías</h2>
+                        <div class="tab__products-categorias-box">
+                          <span class="tab__product active" data-id="cat-1">Botas</span>
+                          <span class="tab__product" data-id="cat-2">Cascos</span>
+                          <span class="tab__product" data-id="cat-3">Chaquetas</span>
+                        </div>
+                      </div>
+
+                      <div class="tab__products-content">
+                        <h2 class="tab__box-title">Articulos mas vendidos</h2>
+                        <div class="tab__products-content-box">
+
+                          <!-- #1 -->
+                          <div class="tab__product-content active-tab" id="cat-1">
+
+                            <select class="sort-select">
+                              <option value="default" disabled selected>Ordenar por:</option>
+                              <option value="price-asc">Precio: de menor a mayor</option>
+                              <option value="price-desc">Precio: de mayor a menor</option>
+                            </select>
+
+                            <div class="product-content__items">
+
+                              <div class="product-content__item" data-price="134.99">
+                                <div class="product-content__item-title">Botas de moto</div>
+                                <img src="images/botas/botas-1.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">134,95€</div>
+                                </div>
+                              </div>
+
+                              <div class="product-content__item" data-price="102.80">
+                                <div class="product-content__item-title">Zapatillas moto SEKTOR</div>
+                                <img src="images/botas/botas-2.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">102,80€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item" data-price="156.95">
+                                <div class="product-content__item-title">Botas de moto Vandal</div>
+                                <img src="images/botas/botas-3.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">156,95€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item" data-price="254.95">
+                                <div class="product-content__item-title">Botas de moto Vandal II</div>
+                                <img src="images/botas/botas-4.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">254,95€</div>
+                                </div>
+                              </div>
+                            </div>
+
+                          </div>
+
+                          <!-- #2 -->
+                          <div class="tab__product-content" id="cat-2">
+                            <select class="sort-select">
+                              <option value="default" disabled selected>Ordenar por:</option>
+                              <option value="price-asc">Precio: de menor a mayor</option>
+                              <option value="price-desc">Precio: de mayor a menor</option>
+                            </select>
+
+                            <div class="product-content__items">
+                              <div class="product-content__item" data-price="251.63">
+                                <div class="product-content__item-title">Scorpion ADX-1</div>
+                                <img src="images/cascos/casco-1.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">251,63€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item" data-price="332.54">
+                                <div class="product-content__item-title">Scorpion ADX-2</div>
+                                <img src="images/cascos/casco-2.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">332,54€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item" data-price="224.66">
+                                <div class="product-content__item-title">Scorpion Exo-930</div>
+                                <img src="images/cascos/casco-3.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">224,66€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item" data-price="142.95">
+                                <div class="product-content__item-title">Scorpion Exo-Tech</div>
+                                <img src="images/cascos/casco-4.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">142,95€</div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+
+                          <!-- #3 -->
+                          <div class="tab__product-content" id="cat-3">
+                            <select class="sort-select">
+                              <option value="default" disabled selected>Ordenar por:</option>
+                              <option value="price-asc">Precio: de menor a mayor</option>
+                              <option value="price-desc">Precio: de mayor a menor</option>
+                            </select>
+
+                            <div class="product-content__items">
+                              <div class="product-content__item" data-price="119.25">
+                                <div class="product-content__item-title">Chaqueta Moto Racing</div>
+                                <img src="images/chaquetas/racing-1.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">119,25€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item" data-price="102.80">
+                                <div class="product-content__item-title">Mujer Racing</div>
+                                <img src="images/chaquetas/racing-2.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">102,80€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item" data-price="135.95">
+                                <div class="product-content__item-title">Racing Hombre</div>
+                                <img src="images/chaquetas/racing-3.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">135,95€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item" data-price="254.95">
+                                <div class="product-content__item-title">Racing Hombre</div>
+                                <img src="images/chaquetas/racing-4.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">254,95€</div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+
+                          <!-- #4 -->
+                          <div class="tab__product-content" id="cat-4">
+                            <select class="sort-select">
+                              <option value="default" disabled selected>Ordenar por:</option>
+                              <option value="price-asc">Precio: de menor a mayor</option>
+                              <option value="price-desc">Precio: de mayor a menor</option>
+                            </select>
+
+                            <div class="product-content__items">
+                              <div class="product-content__item">
+                                <div class="product-content__item-title">Botas de moto</div>
+                                <img src="images/botas/botas-1.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">134,95€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item">
+                                <div class="product-content__item-title">Botas de moto</div>
+                                <img src="images/botas/botas-1.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">134,95€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item">
+                                <div class="product-content__item-title">Botas de moto</div>
+                                <img src="images/botas/botas-1.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">134,95€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item">
+                                <div class="product-content__item-title">Botas de moto</div>
+                                <img src="images/botas/botas-1.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">134,95€</div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+
+                        </div>
+                      </div>
+
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+
+
+
+              <!-- #4(Accesorios) -->
+              <div class="tab-item" id="4">
+                <div class="tab__box">
+
+                  <div class="tab__box-top">
+                    <div class="tab__box-top">
+                      <div class="tab__box-destacados">
+                        <h2 class="tab__box-title">Articulos destacados</h2>
+                        <div class="destacados__box">
+
+                          <div class="destacados__box-item">
+                            <img src="images/cascos/trail-2.jpg" alt="">
+                            <a href="#">AGV Skylinw Block</a>
+                          </div>
+                          <div class="destacados__box-item">
+                            <img src="images/cascos/casco-1.jpg" alt="">
+                            <a href="#">AGV Skylinw Block</a>
+                          </div>
+                          <div class="destacados__box-item">
+                            <img src="images/cascos/casco-3.jpg" alt="">
+                            <a href="#">AGV Skylinw Block</a>
+                          </div>
+                          <div class="destacados__box-item">
+                            <img src="images/cascos/modular-4.jpg" alt="">
+                            <a href="#">AGV Skylinw Block</a>
+                          </div>
+
+
+                        </div>
+                      </div>
+                      <div class="tab__box-marcas">
+                        <h2 class="tab__box-title">Narcas mas vendidas</h2>
+                        <div class="marcas__box">
+                          <div class="destacados__box-item">
+                            <img src="images/web_bg.jpg" alt="">
+                            <a href="#">Ver todas las marcas</a>
+                          </div>
+
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="tab__box-product">
+                    <div class="tab__products">
+
+                      <div class="tab__products-categorias">
+                        <h2 class="tab__box-title">Categorías</h2>
+                        <div class="tab__products-categorias-box">
+                          <span class="tab__product active" data-id="cat-1">Aceite motor</span>
+                          <span class="tab__product" data-id="cat-2">Líquido frenos</span>
+                          <span class="tab__product" data-id="cat-3">Scottoiler</span>
+
+                        </div>
+                      </div>
+
+                      <div class="tab__products-content">
+                        <h2 class="tab__box-title">Articulos mas vendidos</h2>
+                        <div class="tab__products-content-box">
+
+                          <!-- #1 -->
+                          <div class="tab__product-content active-tab" id="cat-1">
+
+                            <select class="sort-select">
+                              <option value="default" disabled selected>Ordenar por:</option>
+                              <option value="price-asc">Precio: de menor a mayor</option>
+                              <option value="price-desc">Precio: de mayor a menor</option>
+                            </select>
+
+                            <div class="product-content__items">
+
+                              <div class="product-content__item" data-price="37.35">
+                                <div class="product-content__item-title">Castrol Power1</div>
+                                <img src="images/aceite/motor-1.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">37,35€</div>
+                                </div>
+                              </div>
+
+                              <div class="product-content__item" data-price="43.50">
+                                <div class="product-content__item-title">Motul 7100</div>
+                                <img src="images/aceite/motor-2.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">43,50€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item" data-price="10.45">
+                                <div class="product-content__item-title">aceite repsol 1l</div>
+                                <img src="images/aceite/motor-3.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">10,45€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item" data-price="18.90">
+                                <div class="product-content__item-title">Motorex 2T</div>
+                                <img src="images/aceite/motor-4.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">18,90€</div>
+                                </div>
+                              </div>
+                            </div>
+
+                          </div>
+
+                          <!-- #2 -->
+                          <div class="tab__product-content" id="cat-2">
+                            <select class="sort-select">
+                              <option value="default" disabled selected>Ordenar por:</option>
+                              <option value="price-asc">Precio: de menor a mayor</option>
+                              <option value="price-desc">Precio: de mayor a menor</option>
+                            </select>
+
+                            <div class="product-content__items" data-price="5.95">
+                              <div class="product-content__item">
+                                <div class="product-content__item-title">Motul DOT 4 0.5 l</div>
+                                <img src="images/aceite/frenos-1.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">5,95€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item" data-price="14.25">
+                                <div class="product-content__item-title">RBF 660</div>
+                                <img src="images/aceite/frenos-2.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">14,25€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item" data-price="12.10">
+                                <div class="product-content__item-title">BREMBO Sport Evo 500</div>
+                                <img src="images/aceite/frenos-3.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">12,10€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item" data-price="12.49">
+                                <div class="product-content__item-title">Limpiafrenos WD40</div>
+                                <img src="images/aceite/frenos-4.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">12,49€</div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+
+                          <!-- #3 -->
+                          <div class="tab__product-content" id="cat-3">
+                            <select class="sort-select">
+                              <option value="default" disabled selected>Ordenar por:</option>
+                              <option value="price-asc">Precio: de menor a mayor</option>
+                              <option value="price-desc">Precio: de mayor a menor</option>
+                            </select>
+
+                            <div class="product-content__items">
+                              <div class="product-content__item" data-price="129.90">
+                                <div class="product-content__item-title">V-System universal</div>
+                                <img src="images/aceite/scottoiler-1.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">129,90€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item" data-price="329.80">
+                                <div class="product-content__item-title">E-System engrase</div>
+                                <img src="images/aceite/scottoiler-2.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">329,80€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item" data-price="275.90">
+                                <div class="product-content__item-title">X-System 3.0</div>
+                                <img src="images/aceite/scottoiler-3.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">275,90€</div>
+                                </div>
+                              </div>
+                              <div class="product-content__item" data-price="12.20">
+                                <div class="product-content__item-title">Aceite Biodegradable</div>
+                                <img src="images/aceite/scottoiler-4.jpg" alt="">
+                                <div class="product-content__item-box">
+                                  <button class="product-content__item-btn">Comprar</button>
+                                  <div class="product-content__item-price">12,20€</div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+
+                        </div>
+                      </div>
+
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+
+        <div class="footer__box">
+          <a href="#">Aviso legal</a>
+          <a href="#">Politica de provacidad</a>
+          <a href="#">Gastos de envio</a>
+          <a href="#">Sistemas de pago</a>
+          <a href="#">Plazos de entrega</a>
+          <a href="#">Devoluciones</a>
+        </div>
+
+        <div class="footer__social">
+          <a class="twitter" href="#"><i class="bi bi-twitter"></i></a>
+          <a class="facebook" href="#"><i class="bi bi-facebook"></i></a>
+          <a class="instagram" href="#"><i class="bi bi-instagram"></i></a>
+        </div>
+
+      </div>
+
+    </div>
+  </footer>
+
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
